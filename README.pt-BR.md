@@ -133,6 +133,6 @@ Consulte o [SECURITY.md](SECURITY.md) para orientações adicionais.
 
 ---
 
-* A curiosidade impulsiona a pesquisa. A prática constrói o conhecimento.*
+*A curiosidade impulsiona a pesquisa. A prática constrói o conhecimento.*
 
 Um repositório de conhecimento em cibersegurança em constante evolução.
