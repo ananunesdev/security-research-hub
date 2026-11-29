@@ -42,16 +42,27 @@ Explore the repository by research area:
 
 | Directory | Description |
 |---|---|
-| [`01-fundamentals/`](01-fundamentals/) | Core cybersecurity concepts |
-| [`02-networking/`](02-networking/) | Networking and network security |
-| [`03-systems-infrastructure/`](03-systems-infrastructure/) | Operating systems and infrastructure |
-| [`04-security-operations/`](04-security-operations/) | Monitoring, detection, and response |
-| [`05-cloud-security/`](05-cloud-security/) | Cloud platforms and security |
-| [`06-offensive-security/`](06-offensive-security/) | Authorized offensive security research |
-| [`07-automation/`](07-automation/) | Scripts and security automation |
-| [`08-research/`](08-research/) | Research, case studies, and technical notes |
-| [`09-projects/`](09-projects/) | Integrated practical projects |
-| [`10-resources/`](10-resources/) | Learning materials and references |
+| [01-fundamentals/](01-fundamentals/) | Core cybersecurity concepts |
+| [02-networking/](02-networking/) | Networking and network security |
+| [03-systems-infrastructure/](03-systems-infrastructure/) | Operating systems and infrastructure |
+| [04-security-operations/](04-security-operations/) | Monitoring, detection, and response |
+| [05-cloud-security/](05-cloud-security/) | Cloud platforms and security |
+| [06-security-research/](06-security-research/) | Technical investigations and security research |
+| [07-automation/](07-automation/) | Scripts and security automation |
+| [08-practical-labs/](08-practical-labs/) | Hands-on experiments and practical exercises |
+| [09-projects/](09-projects/) | Integrated cybersecurity projects |
+| [10-resources/](10-resources/) | Learning materials and references |
+
+## Project Documentation
+
+The following documents provide guidance and track the development of this repository:
+
+| Document | Description |
+|---|---|
+| [ROADMAP.md](ROADMAP.md) | Learning path and technical development goals |
+| [STUDY-LOG.md](STUDY-LOG.md) | Chronological record of learning activities |
+| [RESEARCH-INDEX.md](RESEARCH-INDEX.md) | Index of technical investigations |
+| [docs/](docs/) | Documentation templates and supporting materials |
 
 ## Research & Practical Work
 
