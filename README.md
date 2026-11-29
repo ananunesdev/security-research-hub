@@ -1,3 +1,5 @@
+<div align="center">
+
 # Security Research Hub
 
 **RESEARCH · EXPERIMENTATION · KNOWLEDGE**
@@ -5,6 +7,8 @@
 An independent space for cybersecurity research, practical experimentation, technical documentation, and continuous learning.
 
 [English](README.md) · [Português (BR)](README.pt-BR.md)
+
+</div>
 
 ---
 
