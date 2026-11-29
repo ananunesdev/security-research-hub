@@ -118,7 +118,7 @@ Each substantial research document or practical lab follows a structured approac
 - [ ] Expand technical research and case studies.
 - [ ] Develop integrated cybersecurity projects.
 
-See [`docs/ROADMAP.md`](docs/ROADMAP.md) for further details.
+See [ROADMAP.md](ROADMAP.md) for further details.
 
 ## Ethical Principles
 
