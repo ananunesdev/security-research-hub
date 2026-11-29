@@ -77,12 +77,10 @@ The repository includes different types of technical contributions:
 
 ## Featured Projects
 
-*Projects will be featured here as they are developed and documented.*
+*Projects will be featured as research and practical implementations are completed.*
 
 | Project | Domain | Status |
 |---|---|---|
-| Projects will be featured as research
-and practical implementations are completed. | — | Planned |
 
 ## Tools & Technologies
 
