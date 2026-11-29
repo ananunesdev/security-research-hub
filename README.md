@@ -81,7 +81,8 @@ The repository includes different types of technical contributions:
 
 | Project | Domain | Status |
 |---|---|---|
-| To be announced | — | Planned |
+| Projects will be featured as research
+and practical implementations are completed. | — | Planned |
 
 ## Tools & Technologies
 
