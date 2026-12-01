@@ -1,7 +1,7 @@
 # ACTIVE RECALL — [NOME DO ASSUNTO]
 
 **Categoria:** 01. Fundamentals  
-**Data:**  30.11
+**Data:**  30.11 
 **Status:** Em andamento
 
 ---
