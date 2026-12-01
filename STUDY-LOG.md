@@ -47,13 +47,60 @@ Chronological record of learning activities.
 
 <!-- Add new entries below, starting with the most recent. -->
 
+### 2026-11-30 — Information Security Principles
+
+| Field | Details |
+|---|---|
+| Category | Fundamentals |
+| Type | Theory |
+| Source | Security Research Hub roadmap and prior knowledge |
+| Status | Completed |
+
+**Objectives**
+- Evaluate existing knowledge of Information Security fundamentals.
+- Identify conceptual gaps through Active Recall.
+- Assess the ability to explain and distinguish essential security concepts without consulting reference materials.
+
+**Topics Covered**
+- Information Security and Cybersecurity.
+- Confidentiality, Integrity, and Availability (CIA Triad).
+- Authenticity and non-repudiation.
+- Assets, threats, vulnerabilities, and risks.
+
+**Practical Activities**
+- Completed an Active Recall session without consulting study materials.
+- Explained the concepts in original words and examples.
+- Completed a four-question knowledge check, achieving 4/4 correct answers.
+- Documented the technical feedback and identified areas for future review.
+
+**Key Takeaways**
+- Demonstrated a good initial understanding of the CIA Triad, assets, and vulnerabilities.
+- Recognized the distinction between Information Security and Cybersecurity needs further precision.
+- Identified the importance of distinguishing authenticity from authentication.
+- Understood that risk involves the possibility of a threat exploiting a vulnerability and causing negative consequences, considering probability and impact.
+- Learned the role of non-repudiation in providing evidence of participation in an operation.
+
+**Knowledge Gaps**
+- More precise definition of Information Security.
+- Clear distinction between threats, vulnerabilities, and risks.
+- Difference between authenticity and authentication.
+- Understanding of non-repudiation and its practical applications.
+- Further development of risk assessment concepts, particularly probability and impact.
+
+**Next Steps**
+- Continue following the Fundamentals roadmap.
+- Proceed to Confidentiality, Integrity, and Availability (CIA Triad).
+- Revisit the identified knowledge gaps through spaced reviews rather than requiring complete mastery before progressing.
+
+---
+
 ## 04. Learning Progress
 
 A summary of knowledge areas currently being developed.
 
 | Area | Current Focus | Status |
 |---|---|---|
-| Fundamentals | Cybersecurity foundations | Not Started |
+| Fundamentals | Information Security principles and cybersecurity foundations | In Progress |
 | Networking | Network protocols and analysis | Not Started |
 | Systems & Infrastructure | Linux and Windows | Not Started |
 | Security Operations | SIEM and security monitoring | Not Started |
@@ -64,7 +111,11 @@ A summary of knowledge areas currently being developed.
 
 ## 05. Notes & Observations
 
-Space for relevant observations about the learning process, recurring difficulties, and topics that require further exploration.
+- Initial knowledge assessment indicates a developing foundation in Information Security.
+- Active Recall is being used to evaluate knowledge retention, conceptual understanding, and the ability to explain technical subjects independently.
+- Learning will progress one roadmap topic at a time, without requiring complete mastery before moving forward.
+- Topics with remaining knowledge gaps will be revisited through spaced repetition.
+- For unfamiliar subjects, an initial study session will precede Active Recall. These activities will be documented in separate files.
 
 ## 06. Update Guidelines
 
