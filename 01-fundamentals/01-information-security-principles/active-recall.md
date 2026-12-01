@@ -1,4 +1,4 @@
-# ACTIVE RECALL — [NOME DO ASSUNTO]
+# ACTIVE RECALL — Princípios da Segurança da Informação
 
 **Categoria:** 01. Fundamentals  
 **Data:**  30.11  
@@ -102,19 +102,19 @@ Na análise de riscos, consideramos principalmente:
 - Impacto caso aconteça.
 
 Exemplo: servidor de uma empresa
-Ativo
+Ativo  
 O servidor que armazena os dados dos clientes.
 
-Ameaça
+Ameaça  
 Um criminoso que pretende roubar informações.
 
-Vulnerabilidade
+Vulnerabilidade  
 Uma falha de segurança no servidor que não recebeu uma atualização.
 
-Risco
+Risco  
 A possibilidade de o criminoso explorar a falha, acessar os dados e provocar prejuízos financeiros e reputacionais.
 
-**Não repúdio**
+**Não repúdio**  
 É a propriedade que fornece evidências para evitar que a organização negue posteriormente uma ação ou participação em determinada operação.
 Não repúdio é um mecanismo de registro que utiliza mecanismos confiáveis de evidência, identidade e integridade para comprovar uma situação.
 
